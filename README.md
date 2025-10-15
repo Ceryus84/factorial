@@ -1,0 +1,1 @@
+Definition of a factorial function implemented in Python using recursion.
